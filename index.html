@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributed Multimodal Search for AI Agents | 2026 Comparison</title>
+    <meta name="description" content="Distributed multimodal search engines for AI agents comparison 2026. Compare Jina, Qdrant, Weaviate, Milvus, and more for AI agent retrieval.">
+    <meta name="keywords" content="multimodal search, distributed search, AI agent retrieval, vector search, semantic search, AI agent">
+    <meta property="og:title" content="Distributed Multimodal Search for AI Agents | 2026 Comparison">
+    <meta property="og:description" content="Compare top distributed multimodal search engines for AI agents. Internal KD 84.">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Distributed Multimodal Search Engine Comparison 2026",
+        "description": "Compare Jina, Qdrant, Weaviate, Milvus for AI agent multimodal search",
+        "author": {"@type": "Organization", "name": "Yan Labs"},
+        "datePublished": "2026-03-30",
+        "proficiencyLevel": "Intermediate"
+    }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #06b6d4;
+            --primary-dark: #0891b2;
+            --bg-dark: #0a0a0f;
+            --bg-card: #12121a;
+            --bg-elevated: #1a1a24;
+            --text: #f4f4f5;
+            --text-muted: #a1a1aa;
+            --border: #27272a;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 80px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, #0f0f18 0%, var(--bg-dark) 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #22d3ee 0%, #06b6d4 50%, #0891b2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        main {
+            padding: 60px 0;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--text);
+        }
+
+        section > p {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stats {
+            padding: 40px 0;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .stat-num {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .comparison-table {
+            overflow-x: auto;
+            background: var(--bg-card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--bg-elevated);
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            color: var(--text);
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .feature-card ul {
+            list-style: none;
+        }
+
+        .feature-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-card li:last-child {
+            border-bottom: none;
+        }
+
+        .use-case-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .use-case-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .use-case-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .use-case-card ul {
+            list-style: none;
+        }
+
+        .use-case-card li {
+            padding: 8px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .use-case-card li:last-child {
+            border-bottom: none;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 40px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 32px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            section h2 {
+                font-size: 1.5rem;
+            }
+            .stat-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
+            .use-case-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="badge">Search Engine</span>
+            <h1>Distributed Multimodal Search</h1>
+            <p class="subtitle">Search Engines for AI Agents</p>
+            <p class="tagline">High-performance distributed vector search for multimodal AI agents</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>What is Distributed Multimodal Search?</h2>
+            <p>Distributed multimodal search enables AI agents to search across multiple modalities (text, image, audio, video) using vector embeddings at scale. These systems power retrieval-augmented generation and agentic workflows.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <span class="stat-num">25K+</span>
+                    <span class="stat-label">GitHub Stars (Qdrant)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">20K+</span>
+                    <span class="stat-label">GitHub Stars (Weaviate)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">22K+</span>
+                    <span class="stat-label">GitHub Stars (Milvus)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">8B+</span>
+                    <span class="stat-label">Vectors Indexed</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Comparison: Distributed Multimodal Search Engines</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Qdrant</th>
+                            <th>Weaviate</th>
+                            <th>Milvus</th>
+                            <th>Pinecone</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>GitHub Stars</td>
+                            <td class="highlight">25,000+</td>
+                            <td>20,000+</td>
+                            <td>22,000+</td>
+                            <td>N/A (SaaS)</td>
+                        </tr>
+                        <tr>
+                            <td>Architecture</td>
+                            <td>Distributed</td>
+                            <td>Distributed</td>
+                            <td class="highlight">Distributed</td>
+                            <td>SaaS</td>
+                        </tr>
+                        <tr>
+                            <td>Multi-Modal</td>
+                            <td>Text + Image</td>
+                            <td class="highlight">Text + Image + Audio</td>
+                            <td class="highlight">Multi-modal</td>
+                            <td>Text</td>
+                        </tr>
+                        <tr>
+                            <td>GraphQL API</td>
+                            <td>REST + gRPC</td>
+                            <td class="highlight">GraphQL</td>
+                            <td>REST + gRPC</td>
+                            <td>REST</td>
+                        </tr>
+                        <tr>
+                            <td>HNSW Index</td>
+                            <td class="highlight">Native</td>
+                            <td class="highlight">Native</td>
+                            <td class="highlight">Native</td>
+                            <td>Native</td>
+                        </tr>
+                        <tr>
+                            <td>Self-Hosted</td>
+                            <td class="highlight">Yes</td>
+                            <td class="highlight">Yes</td>
+                            <td class="highlight">Yes</td>
+                            <td>No</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud Native</td>
+                            <td class="highlight">K8s Ready</td>
+                            <td>K8s Ready</td>
+                            <td class="highlight">K8s Ready</td>
+                            <td>SaaS Only</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Core Capabilities</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Vector Search</h3>
+                    <ul>
+                        <li>HNSW indexing</li>
+                        <li>Quantization (PQ/SQ)</li>
+                        <li>Hybrid search (sparse + dense)</li>
+                        <li>Filtered queries</li>
+                        <li>Range search</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Multi-Modal Support</h3>
+                    <ul>
+                        <li>Text embeddings</li>
+                        <li>Image CLIP embeddings</li>
+                        <li>Audio embeddings</li>
+                        <li>Video embeddings</li>
+                        <li>Cross-modal retrieval</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>Scalability</h3>
+                    <ul>
+                        <li>Horizontal scaling</li>
+                        <li>Sharding</li>
+                        <li>Replication</li>
+                        <li>Load balancing</li>
+                        <li>Auto-scaling</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h3>AI Agent Integration</h3>
+                    <ul>
+                        <li>LangChain SDK</li>
+                        <li>LlamaIndex support</td>
+                        <li>REST APIs</li>
+                        <li>gRPC streaming</li>
+                        <li>Webhooks</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Use Cases for AI Agents</h2>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <h3>RAG Applications</h3>
+                    <ul>
+                        <li>Document retrieval</li>
+                        <li>Knowledge base search</li>
+                        <li>Context augmentation</li>
+                        <li>Answer synthesis</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Agentic Workflows</h3>
+                    <ul>
+                        <li>Memory retrieval</li>
+                        <li>Tool selection</li>
+                        <li>Action planning</li>
+                        <li>State management</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <h3>Multimodal Search</h3>
+                    <ul>
+                        <li>Image-to-image</li>
+                        <li>Text-to-image</li>
+                        <li>Audio search</li>
+                        <li>Video retrieval</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Quick Start</h2>
+            <pre style="background: var(--bg-card); padding: 24px; border-radius: 12px; overflow-x: auto; border: 1px solid var(--border);">
+<code># Qdrant example
+pip install qdrant-client
+
+from qdrant_client import QdrantClient
+client = QdrantClient(host="localhost", port=6333)
+
+# Search
+results = client.search(
+    collection_name="my_collection",
+    query_vector=[0.1, 0.2, ...],
+    limit=10
+)</code></pre>
+        </section>
+
+        <section class="cta">
+            <h2>Get Started</h2>
+            <p>Build powerful AI agents with distributed search</p>
+            <a href="https://qdrant.tech/" class="btn" target="_blank">Explore Qdrant</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Distributed Multimodal Search Engine Comparison 2026</p>
+            <p>Built by Yan Labs</p>
+        </div>
+    </footer>
+</body>
+</html>
